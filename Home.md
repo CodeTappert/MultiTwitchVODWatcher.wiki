@@ -38,6 +38,7 @@ Play several Twitch VODs at once and keep them in sync. This page is a quick wal
 - **Play/Pause**: the button, `Space`, or your keyboard's **media key**.
 - **Jump ±10s**: the `⏪ 10s` / `10s ⏩` buttons, `←` / `→`, or media next/previous.
 - **Scrub**: drag the timeline at the bottom.
+- **Speed**: pick `0.25×`–`4×` in the play bar — the videos stay in sync at any rate.
 - **Resync**: `⟲ Resync` re-aligns every stream to the current position.
 - **Fullscreen**: the `⛶` button (just videos + play bar). `Esc` or `F` toggles.
 
